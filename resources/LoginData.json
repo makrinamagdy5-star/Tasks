@@ -1,0 +1,14 @@
+{
+  "valid_login": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalid_login": {
+    "username": "test",
+    "password": "123"
+  },
+  "without_password": {
+    "username": "standard_user",
+    "password": ""
+  }
+}
